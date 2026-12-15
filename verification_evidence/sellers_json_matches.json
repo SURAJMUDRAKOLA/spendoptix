@@ -1,0 +1,81 @@
+{
+  "checked_at_utc": "2026-12-15T10:20:46.811580+00:00",
+  "source": "https://pubmatic.com/sellers.json",
+  "ndtv_name_domain_matches": [
+    {
+      "seller_id": "155977",
+      "name": "NDTV Convergence Limited",
+      "domain": "ndtv.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "156914",
+      "name": "NDTV Convergence (via EB)",
+      "domain": "ndtv.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "158451",
+      "name": "NDTV Convergence Limited",
+      "domain": "ndtv.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "159886",
+      "name": "NDTV Convergence",
+      "domain": "ndtv.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "160630",
+      "name": "NDTV Convergence Limited",
+      "domain": "ndtv.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "162091",
+      "name": "NDTV Convergence Limited",
+      "domain": "ndtv.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "163510",
+      "name": "NDTV",
+      "domain": "ndtv.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "168585",
+      "name": "NDTV",
+      "domain": "whtvr.ai",
+      "seller_type": "INTERMEDIARY"
+    }
+  ],
+  "way2news_name_domain_matches": [],
+  "sample_id_matches": [
+    {
+      "seller_id": "158260",
+      "name": "AdPushup (via EB)",
+      "domain": "google.com",
+      "seller_type": "INTERMEDIARY"
+    },
+    {
+      "seller_id": "161652",
+      "name": "Vertoz",
+      "domain": "incrementx.com",
+      "seller_type": "INTERMEDIARY"
+    },
+    {
+      "seller_id": "162319",
+      "name": "Vidgyor Media Technologies Private Limited (via EB)",
+      "domain": "google.com",
+      "seller_type": "INTERMEDIARY"
+    },
+    {
+      "seller_id": "165691",
+      "name": "Fugo Games",
+      "domain": "fugo.com.tr",
+      "seller_type": "PUBLISHER"
+    }
+  ]
+}

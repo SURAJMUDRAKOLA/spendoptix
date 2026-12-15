@@ -1,0 +1,7 @@
+URL: https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com&hl=en&gl=IN
+Checked: 2026-12-15T10:22:11.416426+00:00
+Status: 200
+Title: None
+Category: News & Magazines (3 matches)
+Developer website found in page: way2news.com (22 matches)
+Languages mentioned on Play Store page: ['Telugu', 'Tamil', 'Hindi', 'English', 'Kannada', 'Malayalam', 'Marathi', 'Gujarati']

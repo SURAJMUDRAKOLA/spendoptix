@@ -1,0 +1,8 @@
+domain,http_status,found,total_lines,direct_count,reseller_count,top_ssps,has_google,checked_at_utc
+bhaskar.com,200,Y,927,238,689,pubmatic.com(86); rubiconproject.com(77); appnexus.com(61); google.com(50); openx.com(45),Y,2026-12-15T10:25:16.867474+00:00
+dailyhunt.in,200,Y,2322,481,1841,pubmatic.com(202); rubiconproject.com(171); google.com(132); appnexus.com(96); smartadserver.com(80),Y,2026-12-15T10:25:18.324985+00:00
+facebook.com,200,N,0,0,0,,N,2026-12-15T10:25:20.422325+00:00
+ndtv.com,200,Y,897,249,648,pubmatic.com(82); rubiconproject.com(73); google.com(54); appnexus.com(43); openx.com(42),Y,2026-12-15T10:25:22.186365+00:00
+ndtv.in,200,Y,897,249,648,pubmatic.com(82); rubiconproject.com(73); google.com(54); appnexus.com(43); openx.com(42),Y,2026-12-15T10:25:23.618734+00:00
+sarkariresult.com,200,Y,1026,229,797,google.com(85); pubmatic.com(74); rubiconproject.com(70); appnexus.com(44); smartadserver.com(37),Y,2026-12-15T10:25:25.095902+00:00
+whatsapp.com,404,N,0,0,0,,N,2026-12-15T10:25:27.064244+00:00
