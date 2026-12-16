@@ -1,7 +1,7 @@
 # SpendOptix Junior PM Take-Home (Suraj)
 
 Making multi-platform ad inventory data trustworthy for a media planner.
-Submitted 15 Dec 2026. The write-up is in `SpendOptix_TakeHome_Suraj.pdf` (2 pages).
+The write-up is in `SpendOptix_TakeHome_Suraj.pdf` (2 pages).
 
 ## Where to find each deliverable
 
