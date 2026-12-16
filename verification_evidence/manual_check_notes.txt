@@ -1,0 +1,41 @@
+MANUAL CHECK NOTES (Suraj, 15 Dec 2026)
+
+Checks 1-7 were done in a browser at about 3:00 pm IST (09:30 UTC).
+Checks 8-9 (Roblox, Netflix) were done on the same day; the exact time was not recorded.
+
+1. ndtv.in/ads.txt, lines found:
+   pubmatic.com,162091,DIRECT,5d62403b186f2ace
+   pubmatic.com,158260,DIRECT,5d62403b186f2ace
+2. ndtv.com/ads.txt vs ndtv.in/ads.txt: looked the same.
+3. pubmatic.com/sellers.json:
+   162091 = NDTV Convergence Limited, ndtv.com, PUBLISHER
+   158260 = AdPushup (via EB), google.com, INTERMEDIARY
+4. ndtv.in page: html lang="hi"; whole page in Hindi.
+5. way2news.com/app-ads.txt: 162319 and 161652 listed (DIRECT and RESELLER).
+   pubmatic.com/sellers.json:
+   162319 = Vidgyor Media Technologies Private Limited (via EB), google.com, INTERMEDIARY
+   161652 = Vertoz, incrementx.com, INTERMEDIARY
+   Limitation: no publisher-name match for Way2News in the PubMatic sellers.json extract;
+   seller identity is verified for these two sampled IDs only.
+6. Play Store (sun.way2sms.hyd.com): category News & Magazines; Telugu, Tamil and more languages mentioned.
+7. whatsapp.com/ads.txt and www.whatsapp.com/ads.txt: both "page not found" (404).
+   A 404 means no public ads.txt was found. It does not prove that no programmatic supply exists.
+8. Roblox supply file lines seen (exact file URL not recorded):
+   pubmatic.com, 164509, DIRECT, 5d62403b186f2ace
+   google.com, pub-3263320582416791, DIRECT, f08c47fec0942fa0
+   google.com, pub-1067768462113947, DIRECT, f08c47fec0942fa0
+   google.com, pub-2259409436529642, DIRECT, f08c47fec0942fa0
+   rubiconproject.com, 19318, DIRECT, 0bfd66d529a55807
+   indexexchange.com, 214070, DIRECT, 50b1c356f2c5c8fc
+   smartadserver.com, 5968, DIRECT, 060d053dcf45cbf3
+   sharethrough.com, 5968, DIRECT, d53b998a7bd4ecd2
+   Roblox advertising page (https://brands.roblox.com/advertising), "Programmatic Access":
+   "Unlock scaled, global demand across major DSPs, including Magnite, Index Exchange, and Display & Video 360."
+   Finding: Roblox declares open-exchange sellers and lists DV360. Whether this Indian Display row is available
+   as a deal is not confirmed.
+9. Netflix:
+   netflix.com ads.txt: "# Last modified 05/28/2024 / netflix.com, 1, DIRECT / OWNERDOMAIN=netflix.com"
+   (no external SSPs declared).
+   India has no ad-supported subscription plan (per Netflix).
+   India is not listed in Google's DV360 Netflix supported-markets guidance.
+   Finding: three public signals point to Netflix India CTV not being available through DV360 (likely, not proven).
